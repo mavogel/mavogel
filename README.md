@@ -23,10 +23,10 @@ I 💕 a good onboarding readme with good example.
 
 #### 🔭 Latest releases I've contributed to
 
+- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.73](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.73), today) - Set up your own VSCode Server on AWS in under 10 minutes
+- [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.62](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.62), today) - An opinionated way to secure your AWS root email boxes
 - [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.21.0-72df2a65-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.21.0-72df2a65-nightly), today) - Release engineering, simplified
 - [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) ([v14.7.0](https://github.com/maxritter/qualitylayer/releases/tag/v14.7.0), 1 day ago) - Plan, implement and verify software with your favorite coding agents. Work in the App or browser, or in your own terminal, IDE or agent app.
-- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.72](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.72), 2 days ago) - Set up your own VSCode Server on AWS in under 10 minutes
-- [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.61](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.61), 2 days ago) - An opinionated way to secure your AWS root email boxes
 - [mavogel/toolbox](https://github.com/mavogel/toolbox) ([v1.1.16](https://github.com/mavogel/toolbox/releases/tag/v1.1.16), 2 days ago) - My toolbox container for debugging
 
 #### ⭐ Recent Stars
