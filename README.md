@@ -18,23 +18,23 @@ I 💕 a good onboarding readme with good example.
 - [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) - Set up your own VSCode Server on AWS in under 10 minutes (2 weeks ago)
 - [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) - An opinionated way to secure your AWS root email boxes (2 weeks ago)
 - [mavogel/kirokit](https://github.com/mavogel/kirokit) - ⚠️ Unofficial tool for simplified templating and sharing of kiro agent configs, steering files, skills and more (3 weeks ago)
-- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) - Release engineering, simplified (3 weeks ago)
+- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) - Release engineering, simplified (4 weeks ago)
 - [mavogel/scoop-bucket](https://github.com/mavogel/scoop-bucket) - Bucket for windows installations (1 month ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.73](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.73), today) - Set up your own VSCode Server on AWS in under 10 minutes
-- [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.62](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.62), today) - An opinionated way to secure your AWS root email boxes
-- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.21.0-72df2a65-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.21.0-72df2a65-nightly), today) - Release engineering, simplified
-- [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) ([v14.7.0](https://github.com/maxritter/qualitylayer/releases/tag/v14.7.0), 1 day ago) - Plan, implement and verify software with your favorite coding agents. Work in the App or browser, or in your own terminal, IDE or agent app.
-- [mavogel/toolbox](https://github.com/mavogel/toolbox) ([v1.1.16](https://github.com/mavogel/toolbox/releases/tag/v1.1.16), 2 days ago) - My toolbox container for debugging
+- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.73](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.73), 1 day ago) - Set up your own VSCode Server on AWS in under 10 minutes
+- [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.62](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.62), 1 day ago) - An opinionated way to secure your AWS root email boxes
+- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.21.0-72df2a65-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.21.0-72df2a65-nightly), 1 day ago) - Release engineering, simplified
+- [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) ([v14.7.0](https://github.com/maxritter/qualitylayer/releases/tag/v14.7.0), 2 days ago) - Plan, implement and verify software with your favorite coding agents. Work in the App or browser, or in your own terminal, IDE or agent app.
+- [mavogel/toolbox](https://github.com/mavogel/toolbox) ([v1.1.16](https://github.com/mavogel/toolbox/releases/tag/v1.1.16), 3 days ago) - My toolbox container for debugging
 
 #### ⭐ Recent Stars
 
 - [cnoe-io/idpbuilder](https://github.com/cnoe-io/idpbuilder) - Spin up a complete internal developer platform with only Docker required as a dependency. (1 week ago)
 - [AikidoSec/safe-chain](https://github.com/AikidoSec/safe-chain) - Protect against malicious code installed via npm, yarn, pnpm, npx, pnpx, pip, uv and poetry with Aikido Safe Chain. Free to use, no tokens required. (2 weeks ago)
 - [aws-samples/sample-eks-nitro-sandbox](https://github.com/aws-samples/sample-eks-nitro-sandbox) - AWS Nitro Sandbox on EKS Blueprints (2 weeks ago)
-- [Beingpax/VoiceInk](https://github.com/Beingpax/VoiceInk) - The best open-source alternative to Superwhisper &amp; Wispr Flow. Voice-to-text app for macOS with no subscription (2 weeks ago)
+- [Beingpax/VoiceInk](https://github.com/Beingpax/VoiceInk) - The best open-source alternative to Superwhisper &amp; Wispr Flow. Voice-to-text app for macOS with no subscription (3 weeks ago)
 - [heydamir/unslop](https://github.com/heydamir/unslop) - A Claude skill that turns vibecoded, AI-looking UI into a designed interface (4 weeks ago)
 
 #### 👯 Check out some of my recent followers
