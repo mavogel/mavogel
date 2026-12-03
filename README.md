@@ -23,15 +23,15 @@ I 💕 a good onboarding readme with good example.
 
 #### 🔭 Latest releases I've contributed to
 
-- [mavogel/toolbox](https://github.com/mavogel/toolbox) ([v1.1.17](https://github.com/mavogel/toolbox/releases/tag/v1.1.17), 1 day ago) - My toolbox container for debugging
-- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.76](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.76), 1 day ago) - Set up your own VSCode Server on AWS in under 10 minutes
-- [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.64](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.64), 1 day ago) - An opinionated way to secure your AWS root email boxes
-- [mavogel/kirokit](https://github.com/mavogel/kirokit) ([v0.9.3](https://github.com/mavogel/kirokit/releases/tag/v0.9.3), 2 days ago) - ⚠️ Unofficial tool for simplified templating and sharing of kiro agent configs, steering files, skills and more
-- [mavogel/mvc-projen](https://github.com/mavogel/mvc-projen) ([v0.0.84](https://github.com/mavogel/mvc-projen/releases/tag/v0.0.84), 3 days ago) - Projen templates for our projects
+- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.21.0-a8075d45-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.21.0-a8075d45-nightly), today) - Release engineering, simplified
+- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.77](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.77), 1 day ago) - Set up your own VSCode Server on AWS in under 10 minutes
+- [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.65](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.65), 1 day ago) - An opinionated way to secure your AWS root email boxes
+- [mavogel/toolbox](https://github.com/mavogel/toolbox) ([v1.1.17](https://github.com/mavogel/toolbox/releases/tag/v1.1.17), 2 days ago) - My toolbox container for debugging
+- [mavogel/kirokit](https://github.com/mavogel/kirokit) ([v0.9.3](https://github.com/mavogel/kirokit/releases/tag/v0.9.3), 3 days ago) - ⚠️ Unofficial tool for simplified templating and sharing of kiro agent configs, steering files, skills and more
 
 #### ⭐ Recent Stars
 
-- [skyhook-io/radar](https://github.com/skyhook-io/radar) - The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what&#39;s broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary. (3 days ago)
+- [skyhook-io/radar](https://github.com/skyhook-io/radar) - The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what&#39;s broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary. (4 days ago)
 - [cnoe-io/idpbuilder](https://github.com/cnoe-io/idpbuilder) - Spin up a complete internal developer platform with only Docker required as a dependency. (2 weeks ago)
 - [AikidoSec/safe-chain](https://github.com/AikidoSec/safe-chain) - Protect against malicious code installed via npm, yarn, pnpm, npx, pnpx, pip, uv and poetry with Aikido Safe Chain. Free to use, no tokens required. (2 weeks ago)
 - [aws-samples/sample-eks-nitro-sandbox](https://github.com/aws-samples/sample-eks-nitro-sandbox) - AWS Nitro Sandbox on EKS Blueprints (3 weeks ago)
