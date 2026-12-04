@@ -17,23 +17,23 @@ I 💕 a good onboarding readme with good example.
 
 - [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) - Set up your own VSCode Server on AWS in under 10 minutes (2 weeks ago)
 - [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) - An opinionated way to secure your AWS root email boxes (2 weeks ago)
-- [mavogel/kirokit](https://github.com/mavogel/kirokit) - ⚠️ Unofficial tool for simplified templating and sharing of kiro agent configs, steering files, skills and more (4 weeks ago)
+- [mavogel/kirokit](https://github.com/mavogel/kirokit) - ⚠️ Unofficial tool for simplified templating and sharing of kiro agent configs, steering files, skills and more (1 month ago)
 - [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) - Release engineering, simplified (1 month ago)
 - [mavogel/scoop-bucket](https://github.com/mavogel/scoop-bucket) - Bucket for windows installations (1 month ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.21.0-a8075d45-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.21.0-a8075d45-nightly), today) - Release engineering, simplified
-- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.77](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.77), 1 day ago) - Set up your own VSCode Server on AWS in under 10 minutes
-- [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.65](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.65), 1 day ago) - An opinionated way to secure your AWS root email boxes
-- [mavogel/toolbox](https://github.com/mavogel/toolbox) ([v1.1.17](https://github.com/mavogel/toolbox/releases/tag/v1.1.17), 2 days ago) - My toolbox container for debugging
-- [mavogel/kirokit](https://github.com/mavogel/kirokit) ([v0.9.3](https://github.com/mavogel/kirokit/releases/tag/v0.9.3), 3 days ago) - ⚠️ Unofficial tool for simplified templating and sharing of kiro agent configs, steering files, skills and more
+- [mavogel/toolbox](https://github.com/mavogel/toolbox) ([v1.1.18](https://github.com/mavogel/toolbox/releases/tag/v1.1.18), today) - My toolbox container for debugging
+- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.20.4](https://github.com/goreleaser/goreleaser/releases/tag/v2.20.4), today) - Release engineering, simplified
+- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.78](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.78), today) - Set up your own VSCode Server on AWS in under 10 minutes
+- [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.65](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.65), 2 days ago) - An opinionated way to secure your AWS root email boxes
+- [mavogel/kirokit](https://github.com/mavogel/kirokit) ([v0.9.3](https://github.com/mavogel/kirokit/releases/tag/v0.9.3), 4 days ago) - ⚠️ Unofficial tool for simplified templating and sharing of kiro agent configs, steering files, skills and more
 
 #### ⭐ Recent Stars
 
-- [skyhook-io/radar](https://github.com/skyhook-io/radar) - The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what&#39;s broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary. (4 days ago)
+- [skyhook-io/radar](https://github.com/skyhook-io/radar) - The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what&#39;s broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary. (5 days ago)
 - [cnoe-io/idpbuilder](https://github.com/cnoe-io/idpbuilder) - Spin up a complete internal developer platform with only Docker required as a dependency. (2 weeks ago)
-- [AikidoSec/safe-chain](https://github.com/AikidoSec/safe-chain) - Protect against malicious code installed via npm, yarn, pnpm, npx, pnpx, pip, uv and poetry with Aikido Safe Chain. Free to use, no tokens required. (2 weeks ago)
+- [AikidoSec/safe-chain](https://github.com/AikidoSec/safe-chain) - Protect against malicious code installed via npm, yarn, pnpm, npx, pnpx, pip, uv and poetry with Aikido Safe Chain. Free to use, no tokens required. (3 weeks ago)
 - [aws-samples/sample-eks-nitro-sandbox](https://github.com/aws-samples/sample-eks-nitro-sandbox) - AWS Nitro Sandbox on EKS Blueprints (3 weeks ago)
 - [Beingpax/VoiceInk](https://github.com/Beingpax/VoiceInk) - The best open-source alternative to Superwhisper &amp; Wispr Flow. Voice-to-text app for macOS with no subscription (3 weeks ago)
 
