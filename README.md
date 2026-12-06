@@ -23,8 +23,8 @@ I 💕 a good onboarding readme with good example.
 
 #### 🔭 Latest releases I've contributed to
 
-- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.21.0-928d14bce-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.21.0-928d14bce-nightly), today) - Release engineering, simplified
-- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.79](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.79), 1 day ago) - Set up your own VSCode Server on AWS in under 10 minutes
+- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.80](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.80), today) - Set up your own VSCode Server on AWS in under 10 minutes
+- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.20.5](https://github.com/goreleaser/goreleaser/releases/tag/v2.20.5), today) - Release engineering, simplified
 - [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.67](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.67), 1 day ago) - An opinionated way to secure your AWS root email boxes
 - [mavogel/toolbox](https://github.com/mavogel/toolbox) ([v1.1.18](https://github.com/mavogel/toolbox/releases/tag/v1.1.18), 2 days ago) - My toolbox container for debugging
 - [mavogel/kirokit](https://github.com/mavogel/kirokit) ([v0.9.3](https://github.com/mavogel/kirokit/releases/tag/v0.9.3), 6 days ago) - ⚠️ Unofficial tool for simplified templating and sharing of kiro agent configs, steering files, skills and more
