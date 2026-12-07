@@ -23,10 +23,10 @@ I 💕 a good onboarding readme with good example.
 
 #### 🔭 Latest releases I've contributed to
 
-- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.81](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.81), 1 day ago) - Set up your own VSCode Server on AWS in under 10 minutes
-- [mavogel/toolbox](https://github.com/mavogel/toolbox) ([v1.1.19](https://github.com/mavogel/toolbox/releases/tag/v1.1.19), 1 day ago) - My toolbox container for debugging
+- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.82](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.82), today) - Set up your own VSCode Server on AWS in under 10 minutes
+- [mavogel/toolbox](https://github.com/mavogel/toolbox) ([v1.1.20](https://github.com/mavogel/toolbox/releases/tag/v1.1.20), today) - My toolbox container for debugging
+- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.21.0-091df2d27-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.21.0-091df2d27-nightly), today) - Release engineering, simplified
 - [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) ([v14.8.1](https://github.com/maxritter/qualitylayer/releases/tag/v14.8.1), 1 day ago) - Plan, implement and verify software with your favorite coding agents. Work in the App or browser, or in your own terminal, IDE or agent app.
-- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.20.5](https://github.com/goreleaser/goreleaser/releases/tag/v2.20.5), 1 day ago) - Release engineering, simplified
 - [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.67](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.67), 2 days ago) - An opinionated way to secure your AWS root email boxes
 
 #### ⭐ Recent Stars
