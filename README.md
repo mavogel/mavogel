@@ -23,16 +23,16 @@ I 💕 a good onboarding readme with good example.
 
 #### 🔭 Latest releases I've contributed to
 
-- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.84](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.84), today) - Set up your own VSCode Server on AWS in under 10 minutes
-- [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.68](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.68), today) - An opinionated way to secure your AWS root email boxes
-- [mavogel/mvc-projen](https://github.com/mavogel/mvc-projen) ([v0.0.85](https://github.com/mavogel/mvc-projen/releases/tag/v0.0.85), 1 day ago) - Projen templates for our projects
-- [mavogel/toolbox](https://github.com/mavogel/toolbox) ([v1.1.20](https://github.com/mavogel/toolbox/releases/tag/v1.1.20), 1 day ago) - My toolbox container for debugging
-- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.21.0-091df2d27-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.21.0-091df2d27-nightly), 1 day ago) - Release engineering, simplified
+- [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) ([v15.0.0-beta.2](https://github.com/maxritter/qualitylayer/releases/tag/v15.0.0-beta.2), today) - Plan, implement and verify software with your favorite coding agents. Work in the App or browser, or in your own terminal, IDE or agent app.
+- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.85](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.85), today) - Set up your own VSCode Server on AWS in under 10 minutes
+- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.21.0-b633a143d-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.21.0-b633a143d-nightly), today) - Release engineering, simplified
+- [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.68](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.68), 1 day ago) - An opinionated way to secure your AWS root email boxes
+- [mavogel/mvc-projen](https://github.com/mavogel/mvc-projen) ([v0.0.85](https://github.com/mavogel/mvc-projen/releases/tag/v0.0.85), 2 days ago) - Projen templates for our projects
 
 #### ⭐ Recent Stars
 
 - [skyhook-io/radar](https://github.com/skyhook-io/radar) - The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what&#39;s broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary. (1 week ago)
-- [cnoe-io/idpbuilder](https://github.com/cnoe-io/idpbuilder) - Spin up a complete internal developer platform with only Docker required as a dependency. (2 weeks ago)
+- [cnoe-io/idpbuilder](https://github.com/cnoe-io/idpbuilder) - Spin up a complete internal developer platform with only Docker required as a dependency. (3 weeks ago)
 - [AikidoSec/safe-chain](https://github.com/AikidoSec/safe-chain) - Protect against malicious code installed via npm, yarn, pnpm, npx, pnpx, pip, uv and poetry with Aikido Safe Chain. Free to use, no tokens required. (3 weeks ago)
 - [aws-samples/sample-eks-nitro-sandbox](https://github.com/aws-samples/sample-eks-nitro-sandbox) - AWS Nitro Sandbox on EKS Blueprints (4 weeks ago)
 - [Beingpax/VoiceInk](https://github.com/Beingpax/VoiceInk) - The best open-source alternative to Superwhisper &amp; Wispr Flow. Voice-to-text app for macOS with no subscription (1 month ago)
