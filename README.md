@@ -23,15 +23,15 @@ I 💕 a good onboarding readme with good example.
 
 #### 🔭 Latest releases I've contributed to
 
-- [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) ([v15.4.0](https://github.com/maxritter/qualitylayer/releases/tag/v15.4.0), today) - Plan, implement and verify software with your favorite coding agents. Work in the App or browser, or in your own terminal, IDE or agent app.
-- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.99](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.99), today) - Set up your own VSCode Server on AWS in under 10 minutes
-- [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.76](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.76), today) - An opinionated way to secure your AWS root email boxes
-- [mavogel/toolbox](https://github.com/mavogel/toolbox) ([v1.1.26](https://github.com/mavogel/toolbox/releases/tag/v1.1.26), 1 day ago) - My toolbox container for debugging
-- [mavogel/mvc-projen](https://github.com/mavogel/mvc-projen) ([v0.0.88](https://github.com/mavogel/mvc-projen/releases/tag/v0.0.88), 3 days ago) - Projen templates for our projects
+- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.21.0-438e5e7d2-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.21.0-438e5e7d2-nightly), today) - Release engineering, simplified
+- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.99](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.99), 1 day ago) - Set up your own VSCode Server on AWS in under 10 minutes
+- [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.76](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.76), 1 day ago) - An opinionated way to secure your AWS root email boxes
+- [mavogel/toolbox](https://github.com/mavogel/toolbox) ([v1.1.26](https://github.com/mavogel/toolbox/releases/tag/v1.1.26), 2 days ago) - My toolbox container for debugging
+- [mavogel/mvc-projen](https://github.com/mavogel/mvc-projen) ([v0.0.88](https://github.com/mavogel/mvc-projen/releases/tag/v0.0.88), 4 days ago) - Projen templates for our projects
 
 #### ⭐ Recent Stars
 
-- [lukaszbudnik/keycloak-kubernetes](https://github.com/lukaszbudnik/keycloak-kubernetes) - Keycloak cluster deployed to Kubernetes (6 days ago)
+- [lukaszbudnik/keycloak-kubernetes](https://github.com/lukaszbudnik/keycloak-kubernetes) - Keycloak cluster deployed to Kubernetes (1 week ago)
 - [aws-samples/sample-collaborative-ai-dlc](https://github.com/aws-samples/sample-collaborative-ai-dlc) - AI-DLC: Collaborative AI-Driven Development Lifecycle (1 week ago)
 - [skyhook-io/radar](https://github.com/skyhook-io/radar) - The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what&#39;s broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary. (2 weeks ago)
 - [cnoe-io/idpbuilder](https://github.com/cnoe-io/idpbuilder) - Spin up a complete internal developer platform with only Docker required as a dependency. (1 month ago)
