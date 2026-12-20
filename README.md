@@ -23,7 +23,7 @@ I 💕 a good onboarding readme with good example.
 
 #### 🔭 Latest releases I've contributed to
 
-- [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) ([v15.5.2](https://github.com/maxritter/qualitylayer/releases/tag/v15.5.2), today) - ⚙️ The software factory with you in the loop: Plan, implement and verify production-grade software with your favorite coding agents. Local-first, works with your own subscriptions.
+- [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) ([v15.6.0](https://github.com/maxritter/qualitylayer/releases/tag/v15.6.0), today) - ⚙️ The software factory with you in the loop: Plan, implement and verify production-grade software with your favorite coding agents. Local-first, works with your own subscriptions.
 - [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.101](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.101), today) - Set up your own VSCode Server on AWS in under 10 minutes
 - [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.78](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.78), today) - An opinionated way to secure your AWS root email boxes
 - [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.21.0-9e8a28993-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.21.0-9e8a28993-nightly), today) - Release engineering, simplified
