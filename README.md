@@ -23,16 +23,16 @@ I 💕 a good onboarding readme with good example.
 
 #### 🔭 Latest releases I've contributed to
 
-- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.20.7](https://github.com/goreleaser/goreleaser/releases/tag/v2.20.7), today) - Release engineering, simplified
-- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.105](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.105), today) - Set up your own VSCode Server on AWS in under 10 minutes
-- [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.80](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.80), today) - An opinionated way to secure your AWS root email boxes
-- [mavogel/mvc-projen](https://github.com/mavogel/mvc-projen) ([v0.0.90](https://github.com/mavogel/mvc-projen/releases/tag/v0.0.90), 1 day ago) - Projen templates for our projects
-- [mavogel/toolbox](https://github.com/mavogel/toolbox) ([v1.1.26](https://github.com/mavogel/toolbox/releases/tag/v1.1.26), 5 days ago) - My toolbox container for debugging
+- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.20.7](https://github.com/goreleaser/goreleaser/releases/tag/v2.20.7), 1 day ago) - Release engineering, simplified
+- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.105](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.105), 1 day ago) - Set up your own VSCode Server on AWS in under 10 minutes
+- [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.80](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.80), 1 day ago) - An opinionated way to secure your AWS root email boxes
+- [mavogel/mvc-projen](https://github.com/mavogel/mvc-projen) ([v0.0.90](https://github.com/mavogel/mvc-projen/releases/tag/v0.0.90), 2 days ago) - Projen templates for our projects
+- [mavogel/toolbox](https://github.com/mavogel/toolbox) ([v1.1.26](https://github.com/mavogel/toolbox/releases/tag/v1.1.26), 6 days ago) - My toolbox container for debugging
 
 #### ⭐ Recent Stars
 
 - [lukaszbudnik/keycloak-kubernetes](https://github.com/lukaszbudnik/keycloak-kubernetes) - Keycloak cluster deployed to Kubernetes (1 week ago)
-- [aws-samples/sample-collaborative-ai-dlc](https://github.com/aws-samples/sample-collaborative-ai-dlc) - AI-DLC: Collaborative AI-Driven Development Lifecycle (1 week ago)
+- [aws-samples/sample-collaborative-ai-dlc](https://github.com/aws-samples/sample-collaborative-ai-dlc) - AI-DLC: Collaborative AI-Driven Development Lifecycle (2 weeks ago)
 - [skyhook-io/radar](https://github.com/skyhook-io/radar) - The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what&#39;s broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary. (3 weeks ago)
 - [cnoe-io/idpbuilder](https://github.com/cnoe-io/idpbuilder) - Spin up a complete internal developer platform with only Docker required as a dependency. (1 month ago)
 - [AikidoSec/safe-chain](https://github.com/AikidoSec/safe-chain) - Protect against malicious code installed via npm, yarn, pnpm, npx, pnpx, pip, uv and poetry with Aikido Safe Chain. Free to use, no tokens required. (1 month ago)
