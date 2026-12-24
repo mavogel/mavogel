@@ -19,15 +19,15 @@ I 💕 a good onboarding readme with good example.
 - [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) - An opinionated way to secure your AWS root email boxes (1 month ago)
 - [mavogel/kirokit](https://github.com/mavogel/kirokit) - ⚠️ Unofficial tool for simplified templating and sharing of kiro agent configs, steering files, skills and more (1 month ago)
 - [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) - Release engineering, simplified (1 month ago)
-- [mavogel/scoop-bucket](https://github.com/mavogel/scoop-bucket) - Bucket for windows installations (1 month ago)
+- [mavogel/scoop-bucket](https://github.com/mavogel/scoop-bucket) - Bucket for windows installations (2 months ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.106](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.106), today) - Set up your own VSCode Server on AWS in under 10 minutes
-- [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.81](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.81), today) - An opinionated way to secure your AWS root email boxes
-- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.20.7](https://github.com/goreleaser/goreleaser/releases/tag/v2.20.7), 1 day ago) - Release engineering, simplified
-- [mavogel/mvc-projen](https://github.com/mavogel/mvc-projen) ([v0.0.90](https://github.com/mavogel/mvc-projen/releases/tag/v0.0.90), 2 days ago) - Projen templates for our projects
-- [mavogel/toolbox](https://github.com/mavogel/toolbox) ([v1.1.26](https://github.com/mavogel/toolbox/releases/tag/v1.1.26), 6 days ago) - My toolbox container for debugging
+- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.21.0-cf0a85938-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.21.0-cf0a85938-nightly), today) - Release engineering, simplified
+- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.106](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.106), 1 day ago) - Set up your own VSCode Server on AWS in under 10 minutes
+- [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.81](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.81), 1 day ago) - An opinionated way to secure your AWS root email boxes
+- [mavogel/mvc-projen](https://github.com/mavogel/mvc-projen) ([v0.0.90](https://github.com/mavogel/mvc-projen/releases/tag/v0.0.90), 3 days ago) - Projen templates for our projects
+- [mavogel/toolbox](https://github.com/mavogel/toolbox) ([v1.1.26](https://github.com/mavogel/toolbox/releases/tag/v1.1.26), 1 week ago) - My toolbox container for debugging
 
 #### ⭐ Recent Stars
 
