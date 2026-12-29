@@ -23,9 +23,9 @@ I 💕 a good onboarding readme with good example.
 
 #### 🔭 Latest releases I've contributed to
 
+- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.110](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.110), today) - Set up your own VSCode Server on AWS in under 10 minutes
 - [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.87](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.87), today) - An opinionated way to secure your AWS root email boxes
-- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.109](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.109), today) - Set up your own VSCode Server on AWS in under 10 minutes
-- [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) ([v16.0.0](https://github.com/maxritter/qualitylayer/releases/tag/v16.0.0), 1 day ago) - Software factories as code for AI coding agents. Define the stages, checks and approvals in your repository. QualityLayer runs locally. You decide what to merge.
+- [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) ([v16.0.0](https://github.com/maxritter/qualitylayer/releases/tag/v16.0.0), 1 day ago) - Software factories as code for AI coding agents. Define the stages, checks and approvals in your repository. QualityLayer runs locally. Runs on top of your own agents.
 - [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.21.0-a086113c2-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.21.0-a086113c2-nightly), 2 days ago) - Release engineering, simplified
 - [mavogel/mvc-projen](https://github.com/mavogel/mvc-projen) ([v0.0.90](https://github.com/mavogel/mvc-projen/releases/tag/v0.0.90), 1 week ago) - Projen templates for our projects
 
