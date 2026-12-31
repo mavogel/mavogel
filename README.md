@@ -23,11 +23,11 @@ I 💕 a good onboarding readme with good example.
 
 #### 🔭 Latest releases I've contributed to
 
-- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.112](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.112), 1 day ago) - Set up your own VSCode Server on AWS in under 10 minutes
-- [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.88](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.88), 1 day ago) - An opinionated way to secure your AWS root email boxes
-- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.21.0-9f2247ad6-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.21.0-9f2247ad6-nightly), 1 day ago) - Release engineering, simplified
+- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.113](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.113), today) - Set up your own VSCode Server on AWS in under 10 minutes
+- [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.89](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.89), today) - An opinionated way to secure your AWS root email boxes
+- [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) ([v16.1.1](https://github.com/maxritter/qualitylayer/releases/tag/v16.1.1), today) - Software factories as code for AI coding agents. Define the stages, checks and approvals in your repository. QualityLayer runs locally. Runs on top of your own agents.
+- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.21.0-55104394f-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.21.0-55104394f-nightly), today) - Release engineering, simplified
 - [mavogel/mvc-projen](https://github.com/mavogel/mvc-projen) ([v0.0.90](https://github.com/mavogel/mvc-projen/releases/tag/v0.0.90), 1 week ago) - Projen templates for our projects
-- [mavogel/toolbox](https://github.com/mavogel/toolbox) ([v1.1.26](https://github.com/mavogel/toolbox/releases/tag/v1.1.26), 2 weeks ago) - My toolbox container for debugging
 
 #### ⭐ Recent Stars
 
