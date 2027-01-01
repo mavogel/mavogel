@@ -23,10 +23,10 @@ I 💕 a good onboarding readme with good example.
 
 #### 🔭 Latest releases I've contributed to
 
-- [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) ([v16.2.0](https://github.com/maxritter/qualitylayer/releases/tag/v16.2.0), today) - Software factory as code for Claude Code, Codex and other AI coding agents. Runs locally, with you in the loop.
-- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.113](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.113), today) - Set up your own VSCode Server on AWS in under 10 minutes
-- [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.89](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.89), today) - An opinionated way to secure your AWS root email boxes
-- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.21.0-55104394f-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.21.0-55104394f-nightly), today) - Release engineering, simplified
+- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.21.0-700336b7d-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.21.0-700336b7d-nightly), today) - Release engineering, simplified
+- [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) ([v16.2.0](https://github.com/maxritter/qualitylayer/releases/tag/v16.2.0), 1 day ago) - Software factory as code for Claude Code, Codex and other AI coding agents. Runs locally, with you in the loop.
+- [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.113](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.113), 1 day ago) - Set up your own VSCode Server on AWS in under 10 minutes
+- [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.89](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.89), 1 day ago) - An opinionated way to secure your AWS root email boxes
 - [mavogel/mvc-projen](https://github.com/mavogel/mvc-projen) ([v0.0.90](https://github.com/mavogel/mvc-projen/releases/tag/v0.0.90), 1 week ago) - Projen templates for our projects
 
 #### ⭐ Recent Stars
