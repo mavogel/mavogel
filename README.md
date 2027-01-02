@@ -23,8 +23,8 @@ I 💕 a good onboarding readme with good example.
 
 #### 🔭 Latest releases I've contributed to
 
-- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.21.0-700336b7d-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.21.0-700336b7d-nightly), 1 day ago) - Release engineering, simplified
-- [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) ([v16.2.0](https://github.com/maxritter/qualitylayer/releases/tag/v16.2.0), 2 days ago) - Software factory for Claude Code, Codex and other AI agents
+- [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) ([v16.3.0](https://github.com/maxritter/qualitylayer/releases/tag/v16.3.0), today) - Software factory for Claude Code, Codex and other AI agents
+- [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.21.0-dd547a7e4-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.21.0-dd547a7e4-nightly), today) - Release engineering, simplified
 - [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.113](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.113), 2 days ago) - Set up your own VSCode Server on AWS in under 10 minutes
 - [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.89](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.89), 2 days ago) - An opinionated way to secure your AWS root email boxes
 - [mavogel/mvc-projen](https://github.com/mavogel/mvc-projen) ([v0.0.90](https://github.com/mavogel/mvc-projen/releases/tag/v0.0.90), 1 week ago) - Projen templates for our projects
