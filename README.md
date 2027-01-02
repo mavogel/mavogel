@@ -23,7 +23,7 @@ I 💕 a good onboarding readme with good example.
 
 #### 🔭 Latest releases I've contributed to
 
-- [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) ([v16.3.0](https://github.com/maxritter/qualitylayer/releases/tag/v16.3.0), today) - Software factory for Claude Code, Codex and other AI agents
+- [maxritter/qualitylayer](https://github.com/maxritter/qualitylayer) ([v16.3.1](https://github.com/maxritter/qualitylayer/releases/tag/v16.3.1), today) - Software factory for Claude Code, Codex and other AI agents
 - [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ([v2.21.0-dd547a7e4-nightly](https://github.com/goreleaser/goreleaser/releases/tag/v2.21.0-dd547a7e4-nightly), today) - Release engineering, simplified
 - [mavogel/cdk-vscode-server](https://github.com/mavogel/cdk-vscode-server) ([v0.1.113](https://github.com/mavogel/cdk-vscode-server/releases/tag/v0.1.113), 2 days ago) - Set up your own VSCode Server on AWS in under 10 minutes
 - [mavogel/awscdk-rootmail](https://github.com/mavogel/awscdk-rootmail) ([v0.1.89](https://github.com/mavogel/awscdk-rootmail/releases/tag/v0.1.89), 2 days ago) - An opinionated way to secure your AWS root email boxes
